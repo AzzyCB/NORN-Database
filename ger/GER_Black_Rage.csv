@@ -1,0 +1,5 @@
+Gun,Bullet,Part,Pierce MV,Video frame from first hit at 60 fps,Relative ms,Sample start ms,Sample end ms,HP before,HP after,Loss,Counter A loss,Counter B loss
+Communion +30,Black Rage,Neck,99,0,0,20188,20297,77792,77581,211,211,0
+Communion +30,Black Rage,Belly,65,6,100,20297,20406,77581,77442,139,139,0
+Communion +30,Black Rage,Scales,65,12,200,20406,20516,77442,77026,416,416,416
+Communion +30,Black Rage,Scales,65,18,300,20516,20625,77026,76610,416,416,416

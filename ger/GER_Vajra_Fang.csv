@@ -1,0 +1,79 @@
+Attempt,Move,Change,Log start ms,Log end ms,HP after,HP lost once,Part,Slash defense,Contact damage,Source
+1,Round Fang,1,12594,12703,73743,80,Front Leg,40,46,Part counter
+1,Round Fang,1,12594,12703,73743,,Back Leg,80,17,Second 17 inferred at screen edge
+1,Round Fang,1,12594,12703,73743,,Back Leg,80,17,Second 17 inferred at screen edge
+1,Vertical Fang,2,13578,13688,73738,5,Cape,95,5,Part counter
+1,Vertical Fang,3,13688,13797,73731,7,Cape,95,7,Part counter
+1,Cleave Fang,4,15110,15219,73696,35,Head,65,35,Part counter
+1,Cleave Fang,5,15219,15328,73634,62,Torso,60,62,Part counter
+1,Cleave Fang,6,15328,15438,73600,34,Cape,95,7,Video split
+1,Cleave Fang,6,15328,15438,73600,,Cape,95,10,Video split
+1,Cleave Fang,6,15328,15438,73600,,Cape,95,17,Video split
+2,Round Fang,7,19813,19922,73596,4,Cape,95,4,Part counter
+2,Round Fang,8,19922,20032,73579,17,Back Leg,80,17,Part counter
+2,Round Fang,9,20032,20141,73562,17,Back Leg,80,17,Part counter
+2,Vertical Fang,10,20797,20907,73557,5,Cape,95,5,Part counter
+2,Vertical Fang,11,20907,21016,73550,7,Cape,95,7,Part counter
+2,Vertical Fang,12,21016,21125,73543,7,Cape,95,7,Part counter
+2,Cleave Fang,13,22344,22453,73508,35,Head,65,35,Part counter
+2,Cleave Fang,14,22453,22563,73446,62,Torso,60,62,Part counter
+2,Cleave Fang,15,22563,22672,73412,34,Cape,95,7,Video split
+2,Cleave Fang,15,22563,22672,73412,,Cape,95,8,Video split
+2,Cleave Fang,15,22563,22672,73412,,Cape,95,19,Video split
+3,Round Fang,16,28594,28703,73408,4,Cape,95,4,Part counter
+3,Round Fang,17,28703,28813,73384,24,Back Leg,80,24,Part counter
+3,Vertical Fang,18,29578,29688,73332,52,Torso,60,52,Part counter
+3,Vertical Fang,19,29688,29797,73324,8,Cape,95,8,Part counter
+3,Vertical Fang,20,29797,29907,73245,79,Front Leg,40,79,Part counter
+3,Cleave Fang,21,31000,31125,73113,132,Torso,60,61,Video split
+3,Cleave Fang,21,31000,31125,73113,,Torso,60,71,Video split
+3,Cleave Fang,22,31125,31235,73085,28,Cape,95,10,Video split
+3,Cleave Fang,22,31125,31235,73085,,Cape,95,18,Video split
+4,Round Fang,23,34828,34938,73061,24,Back Leg,80,24,Part counter
+4,Round Fang,24,34938,35047,73009,52,Front Leg,40,52,Part counter
+4,Round Fang,25,35047,35157,73005,4,Cape,95,4,Part counter
+4,Vertical Fang,26,35813,35922,72998,7,Cape,95,7,Part counter
+4,Vertical Fang,27,35922,36032,72919,79,Front Leg,40,79,Part counter
+4,Vertical Fang,28,36032,36141,72911,8,Cape,95,8,Part counter
+4,Cleave Fang,29,37344,37453,72819,92,Front Leg,40,92,Part counter
+4,Cleave Fang,30,37453,37563,72765,54,Head,65,54,Part counter
+4,Cleave Fang,31,37563,37672,72729,36,Cape,95,8,Video split
+4,Cleave Fang,31,37563,37672,72729,,Cape,95,9,Video split
+4,Cleave Fang,31,37563,37672,72729,,Cape,95,19,Video split
+5,Round Fang,32,41172,41282,72708,21,Back Leg,80,17,Part counter
+5,Round Fang,32,41172,41282,72708,,Cape,95,4,Part counter
+5,Round Fang,33,41282,41485,72684,24,Back Leg,80,24,Part counter
+5,Vertical Fang,34,41938,42141,72677,7,Cape,95,7,Part counter
+5,Vertical Fang,35,42141,42250,72625,52,Torso,60,52,Part counter
+5,Vertical Fang,36,42250,42360,72617,8,Cape,95,8,Part counter
+5,Cleave Fang,37,43563,43672,72609,8,Cape,95,8,Part counter
+5,Cleave Fang,38,43672,43782,72547,62,Torso,60,62,Part counter
+5,Cleave Fang,39,43782,43891,72511,36,Cape,95,8,Video split
+5,Cleave Fang,39,43782,43891,72511,,Cape,95,11,Video split
+5,Cleave Fang,39,43782,43891,72511,,Cape,95,17,Video split
+6,Round Fang,40,47735,47844,72487,24,Back Leg,80,24,Part counter
+6,Round Fang,41,47844,47953,72435,52,Back Leg,80,52,Part counter
+6,Round Fang,42,47953,48063,72383,52,Front Leg,40,52,Part counter
+6,Vertical Fang,43,48703,48813,72376,7,Cape,95,7,Part counter
+6,Vertical Fang,44,48813,48922,72315,61,Torso,60,61,Part counter
+6,Cleave Fang,45,50125,50235,72245,70,Torso,60,70,Part counter
+6,Cleave Fang,46,50235,50344,72217,28,Cape,95,10,Video split
+6,Cleave Fang,46,50235,50344,72217,,Cape,95,18,Video split
+7,Round Fang,47,53860,53969,72159,58,Back Leg,80,52,Part counter
+7,Round Fang,47,53860,53969,72159,,Cape,95,6,Part counter
+7,Vertical Fang,48,54735,54938,72084,75,Cape,95,14,Part counter
+7,Vertical Fang,48,54735,54938,72084,,Torso,60,61,Part counter
+7,Vertical Fang,49,54938,55047,72005,79,Front Leg,40,79,Part counter
+7,Cleave Fang,50,56266,56375,71987,18,Cape,95,18,Part counter
+7,Cleave Fang,51,56375,56485,71899,88,Cape,95,9,Part counter
+7,Cleave Fang,51,56375,56485,71899,,Torso,60,79,Part counter
+8,Round Fang,52,59110,59219,71795,104,Torso,60,104,Part counter
+8,Round Fang,53,59219,59328,71724,71,Front Leg,40,71,Part counter
+8,Vertical Fang,54,60094,60203,71611,113,Torso,60,113,Part counter
+8,Vertical Fang,55,60203,60313,71603,8,Cape,95,8,Part counter
+8,Cleave Fang,56,61500,61610,71462,141,Torso,60,141,Part counter
+8,Cleave Fang,57,61610,61719,71452,10,Cape,95,10,Part counter
+9,Round Fang,58,65000,65110,71439,13,Cape,95,13,Part counter
+9,Vertical Fang,59,65985,66094,71326,113,Torso,60,113,Part counter
+9,Vertical Fang,60,66094,66203,71234,92,Front Leg,40,92,Part counter
+9,Cleave Fang,61,67407,67516,71216,18,Cape,95,18,Part counter

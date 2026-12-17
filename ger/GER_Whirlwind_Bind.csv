@@ -1,0 +1,20 @@
+watch_hp_ms,contact,part,hp_lost,hp_after,raw_sample_ms,bind_counter,active_timer,activations,event
+5719,1,Torso,43,8317,5937,22,0,0,buildup
+6469,2,Legs,45,8272,6469,44,0,0,buildup
+7344,3,Arms,43,8229,7562,66,0,0,buildup
+8203,4,Face,53,8176,8625,88,0,0,buildup
+12312,5,Legs,45,8131,12422,110,0,0,buildup
+15125,6,Torso,43,8088,15328,132,0,0,buildup
+15984,7,Torso,43,8045,16422,154,0,0,buildup
+20000,8,Legs,45,8000,20312,176,0,0,buildup
+24203,9,Arms,43,7957,24422,198,0,0,buildup
+25062,10,Torso,43,7914,25500,220,0,0,buildup
+28094,11,Tail,41,7873,28312,242,0,0,buildup
+28953,12,Tail,41,7832,29390,264,0,0,buildup
+30250,13,Tail,41,7791,30469,286,0,0,buildup
+31640,14,Legs,45,7746,32078,308,0,0,buildup
+34453,15,Arms,43,7703,34781,330,0,0,buildup
+38437,16,Legs,45,7658,38547,352,0,0,buildup
+39844,17,Legs,45,7613,40172,374,0,0,buildup
+40719,18,Legs,45,7568,40719,396,0,0,buildup
+41578,19,Legs,45,7523,41797,0,881,1,bind starts

@@ -1,0 +1,19 @@
+watch_hp_ms,contact,part,hp_lost,hp_after,raw_sample_ms,venom_counter,active_timer,activations,event
+10234,1,Face,50,8310,10343,26,0,0,buildup
+10765,2,Arms,43,8267,10875,52,0,0,buildup
+19734,3,Tail,30,8237,19953,78,0,0,buildup
+21453,4,Legs,47,8190,21671,104,0,0,buildup
+25546,5,Legs,47,8143,25546,130,0,0,buildup
+29640,6,Arms,43,8100,30078,156,0,0,buildup
+32875,7,Tail,30,8070,32875,182,0,0,buildup
+33640,8,Tail,30,8040,34062,208,0,0,buildup
+34500,9,Tail,30,8010,34609,234,0,0,buildup
+35250,10,Tail,30,7980,35687,260,0,0,buildup
+36218,11,Legs,48,7932,36218,286,0,0,buildup
+37187,12,Arms,43,7889,37296,312,0,0,buildup
+38046,13,Face,50,7839,38375,338,0,0,buildup
+41718,14,Torso,43,7796,41718,0,747,1,venom starts
+42578,15,Face,50,7746,42796,0,682,1,already active
+42687,,,19,7727,42796,0,682,1,venom tick
+43859,,,19,7708,43859,0,618,1,venom tick
+44828,,,19,7689,44937,0,553,1,venom tick

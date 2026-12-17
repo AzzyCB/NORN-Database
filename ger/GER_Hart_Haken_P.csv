@@ -1,0 +1,141 @@
+Recording,Change,Log start ms,Log end ms,HP after,HP lost once,Pattern,Trial,Part,Slash defense,Damage,Evidence,Min fitting MV,Max fitting MV
+1,1,7422,7532,74970,30,Standing opener,1,Back Leg,80,15,Part counter,78,83
+1,1,7422,7532,74970,,Standing opener,1,Torso,60,15,Part counter,40,41
+1,2,9719,9828,74955,15,Standing opener,2,Torso,60,15,Part counter,40,41
+1,3,9828,9938,74940,15,Standing opener,2,Back Leg,80,15,Part counter,78,83
+1,4,12328,12438,74910,30,Standing opener,3,Back Leg,80,15,Part counter,78,83
+1,4,12328,12438,74910,,Standing opener,3,Torso,60,15,Part counter,40,41
+1,5,15063,15172,74895,15,Heavy Ground,1,Torso,60,15,Part counter,40,41
+1,6,15172,15282,74880,15,Heavy Ground,1,Back Leg,80,15,Part counter,78,83
+1,7,15938,16047,74878,2,Heavy Ground,1,Cape,95,2,Part counter,32,53
+1,8,16047,16157,74861,17,Heavy Ground,1,Back Leg,80,17,Part counter,89,94
+1,9,16594,16703,74839,22,Heavy Ground,1,Front Leg,40,22,Part counter,39,40
+1,10,16703,16813,74822,17,Heavy Ground,1,Back Leg,80,17,Part counter,89,94
+1,11,17360,17469,74803,19,Heavy Ground,1,Torso,60,19,Part counter,50,52
+1,12,17469,17578,74784,19,Heavy Ground,1,Back Leg,80,19,Part counter,100,104
+1,13,19875,19985,74769,15,Heavy Ground,2,Torso,60,15,Part counter,40,41
+1,14,19985,20094,74754,15,Heavy Ground,2,Back Leg,80,15,Part counter,78,83
+1,15,20750,20860,74752,2,Heavy Ground,2,Cape,95,2,Part counter,32,53
+1,16,20860,20969,74735,17,Heavy Ground,2,Back Leg,80,17,Part counter,89,94
+1,17,21407,21516,74713,22,Heavy Ground,2,Front Leg,40,22,Part counter,39,40
+1,18,21516,21625,74696,17,Heavy Ground,2,Back Leg,80,17,Part counter,89,94
+1,19,22172,22282,74677,19,Heavy Ground,2,Torso,60,19,Part counter,50,52
+1,20,22282,22391,74658,19,Heavy Ground,2,Back Leg,80,19,Part counter,100,104
+1,21,47391,47500,74628,30,Heavy Ground,3,Back Leg,80,15,Part counter,78,83
+1,21,47391,47500,74628,,Heavy Ground,3,Torso,60,15,Part counter,40,41
+1,22,48172,48282,74626,2,Heavy Ground,3,Cape,95,2,Part counter,32,53
+1,23,48282,48391,74609,17,Heavy Ground,3,Back Leg,80,17,Part counter,89,94
+1,24,48828,48938,74587,22,Heavy Ground,3,Front Leg,40,22,Part counter,39,40
+1,25,48938,49047,74570,17,Heavy Ground,3,Back Leg,80,17,Part counter,89,94
+1,26,49594,49703,74551,19,Heavy Ground,3,Torso,60,19,Part counter,50,52
+1,27,49703,49813,74532,19,Heavy Ground,3,Back Leg,80,19,Part counter,100,104
+1,28,54719,54828,74517,15,Step sequence,1,Torso,60,15,Part counter,40,41
+1,29,56672,56782,74473,44,Step sequence,2,Front Leg,40,44,Part counter,78,80
+1,30,56782,56891,74460,13,Step sequence,2,Head,65,13,Part counter,39,41
+1,31,58860,58969,74458,2,Step sequence,3,Cape,95,2,Part counter,32,53
+1,32,58969,59078,74443,15,Step sequence,3,Back Leg,80,15,Part counter,78,83
+1,33,61032,61141,74441,2,Step sequence,4,Cape,95,2,Part counter,32,53
+1,34,61141,61266,74426,15,Step sequence,4,Back Leg,80,15,Part counter,78,83
+1,35,67157,67266,74387,39,Heavy Aerial,1,Head,65,39,Part counter,118,120
+1,36,72282,72391,74384,3,Heavy Aerial,2,Cape,95,3,Part counter,54,74
+1,37,75453,75563,74350,34,Heavy Aerial,3,Front Leg,40,34,Part counter,60,61
+1,38,78844,78953,74344,6,Heavy Aerial,4,Cape,95,6,Part counter,118,139
+1,39,78953,79063,74341,3,Heavy Aerial,4,Cape,95,3,Part counter,54,74
+1,40,82891,83094,74332,9,Heavy Aerial,5,Cape,95,6,Video split,118,139
+1,40,82891,83094,74332,,Heavy Aerial,5,Cape,95,3,Video split,54,74
+1,41,89344,89453,74328,4,Light into Heavy Aerial,1,Cape,95,4,Part counter,75,96
+1,42,90328,90438,74320,8,Light into Heavy Aerial,1,Cape,95,8,Unresolved total,,
+1,43,94157,94266,74316,4,Light into Heavy Aerial,2,Cape,95,4,Part counter,75,96
+1,44,95141,95250,74313,3,Light into Heavy Aerial,2,Cape,95,3,Part counter,54,74
+1,45,101813,101922,74310,3,Light into Heavy Aerial,3,Cape,95,3,Part counter,54,74
+1,46,105235,105344,74306,4,Light into Heavy Aerial,4,Cape,95,4,Part counter,75,96
+1,47,106328,106438,74261,45,Light into Heavy Aerial,4,Torso,60,45,Part counter,120,122
+1,48,106438,106547,74239,22,Light into Heavy Aerial,4,Torso,60,22,Part counter,58,60
+2,1,3610,3719,73865,12,Round Fang,1,Head,65,12,Part counter,35,38
+2,2,3719,3828,73843,22,Round Fang,1,Front Leg,40,22,Part counter,39,40
+2,3,3828,3938,73836,7,Round Fang,1,Back Leg,80,7,Part counter,35,40
+2,4,6125,6235,73816,20,Round Fang,2,Front Leg,40,20,Part counter,35,37
+2,5,6235,6344,73801,15,Round Fang,2,Torso,60,15,Part counter,40,41
+2,6,6344,6453,73794,7,Round Fang,2,Back Leg,80,7,Part counter,35,40
+2,7,6453,6563,73784,10,Round Fang,2,Back Leg,80,10,Part counter,52,56
+2,8,8532,8735,73772,12,Round Fang,3,Head,65,12,Part counter,35,38
+2,9,8735,8844,73750,22,Round Fang,3,Front Leg,40,22,Part counter,39,40
+2,10,8844,8969,73748,2,Round Fang,3,Cape,95,2,Part counter,32,53
+2,11,12469,12578,73736,12,Round Fang,4,Head,65,12,Part counter,35,38
+2,12,12578,12688,73714,22,Round Fang,4,Front Leg,40,22,Part counter,39,40
+2,13,12688,12797,73712,2,Round Fang,4,Cape,95,2,Part counter,32,53
+2,14,13344,13453,73700,12,Round Fang,5,Head,65,12,Part counter,35,38
+2,15,13453,13563,73671,29,Round Fang,5,Front Leg,40,22,Part counter,39,40
+2,15,13453,13563,73671,,Round Fang,5,Back Leg,80,7,Part counter,35,40
+2,16,14219,14328,73658,13,Round Fang,6,Torso,60,13,Part counter,34,36
+2,17,14328,14438,73636,22,Round Fang,6,Front Leg,40,22,Part counter,39,40
+2,18,14438,14547,73629,7,Round Fang,6,Back Leg,80,7,Part counter,35,40
+2,19,19360,19469,73616,13,Round Fang,7,Head,65,13,Part counter,39,41
+2,20,19469,19578,73603,13,Round Fang,7,Torso,60,13,Part counter,34,36
+2,21,19578,19688,73581,22,Round Fang,7,Front Leg,40,22,Part counter,39,40
+2,22,20235,20344,73569,12,Round Fang,8,Head,65,12,Part counter,35,38
+2,23,20344,20453,73547,22,Round Fang,8,Front Leg,40,22,Part counter,39,40
+2,24,20453,20563,73540,7,Round Fang,8,Back Leg,80,7,Part counter,35,40
+2,25,21110,21219,73527,13,Round Fang,9,Torso,60,13,Part counter,34,36
+2,26,21219,21328,73520,7,Round Fang,9,Back Leg,80,7,Part counter,35,40
+2,27,21328,21438,73513,7,Round Fang,9,Back Leg,80,7,Part counter,35,40
+2,28,25703,25813,73500,13,Round Fang,10,Head,65,13,Part counter,39,41
+2,29,25813,25922,73468,32,Round Fang,10,Front Leg,40,22,Part counter,39,40
+2,29,25813,25922,73468,,Round Fang,10,Back Leg,80,10,Part counter,52,56
+2,30,26578,26688,73456,12,Round Fang,11,Head,65,12,Part counter,35,38
+2,31,26688,26797,73432,24,Round Fang,11,Front Leg,40,22,Part counter,39,40
+2,31,26688,26797,73432,,Round Fang,11,Cape,95,2,Part counter,32,53
+2,32,27453,27563,73419,13,Round Fang,12,Torso,60,13,Part counter,34,36
+2,33,27563,27672,73397,22,Round Fang,12,Front Leg,40,22,Part counter,39,40
+2,34,27672,27782,73390,7,Round Fang,12,Back Leg,80,7,Part counter,35,40
+2,35,33063,33282,73354,36,Round Fang,13,Front Leg,40,22,Part counter,39,40
+2,35,33063,33282,73354,,Round Fang,13,Cape,95,2,Part counter,32,53
+2,35,33063,33282,73354,,Round Fang,13,Head,65,12,Part counter,35,38
+2,36,33938,34047,73339,15,Vertical Fang,1,Head,65,15,Part counter,45,47
+2,37,34047,34157,73336,3,Vertical Fang,1,Cape,95,3,Part counter,54,74
+2,38,37672,37782,73316,20,Round Fang,14,Front Leg,40,20,Part counter,35,37
+2,39,37782,37891,73294,22,Round Fang,14,Front Leg,40,22,Part counter,39,40
+2,40,37891,38000,73287,7,Round Fang,14,Back Leg,80,7,Part counter,35,40
+2,41,38672,38891,73272,15,Vertical Fang,2,Head,65,15,Part counter,45,47
+2,42,38891,39000,73250,22,Vertical Fang,2,Torso,60,22,Part counter,58,60
+2,43,39000,39110,73208,42,Vertical Fang,2,Tail,25,42,Part counter,60,60
+2,44,43063,43172,73188,20,Round Fang,15,Front Leg,40,20,Part counter,35,37
+2,45,43172,43282,73166,22,Round Fang,15,Front Leg,40,22,Part counter,39,40
+2,46,43282,43407,73159,7,Round Fang,15,Back Leg,80,7,Part counter,35,40
+2,47,44172,44282,73144,15,Vertical Fang,3,Head,65,15,Part counter,45,47
+2,48,44282,44391,73122,22,Vertical Fang,3,Torso,60,22,Part counter,58,60
+2,49,44391,44500,73080,42,Vertical Fang,3,Tail,25,42,Part counter,60,60
+2,50,44500,44610,73031,49,Vertical Fang,3,Tail,25,49,Tail counter only,70,70
+2,51,48782,48891,73019,12,Round Fang,16,Head,65,12,Part counter,35,38
+2,52,48891,49000,72997,22,Round Fang,16,Front Leg,40,22,Part counter,39,40
+2,53,49000,49110,72995,2,Round Fang,16,Cape,95,2,Part counter,32,53
+2,54,49875,49985,72980,15,Vertical Fang,4,Head,65,15,Part counter,45,47
+2,55,49985,50094,72936,44,Vertical Fang,4,Torso,60,22,Video split,58,60
+2,55,49985,50094,72936,,Vertical Fang,4,Torso,60,22,Video split,58,60
+2,56,51297,51407,72921,15,Cleave Fang,1,Head,65,15,Part counter,45,47
+2,57,51516,51625,72895,26,Cleave Fang,1,Torso,60,26,Part counter,69,71
+2,58,51625,51735,72869,26,Cleave Fang,1,Torso,60,26,Part counter,69,71
+2,59,51735,51844,72854,15,Cleave Fang,1,Back Leg,80,15,Part counter,78,83
+2,60,51844,51953,72794,60,Cleave Fang,1,Torso,60,60,Part counter,160,162
+2,61,51953,52063,72731,63,Cleave Fang,1,Tail,25,63,Part counter,90,90
+2,62,55703,55813,72711,20,Round Fang,17,Front Leg,40,20,Part counter,35,37
+2,63,55813,55922,72689,22,Round Fang,17,Front Leg,40,22,Part counter,39,40
+2,64,55922,56032,72682,7,Round Fang,17,Back Leg,80,7,Part counter,35,40
+2,65,56688,56797,72667,15,Vertical Fang,5,Head,65,15,Part counter,45,47
+2,66,56797,56907,72645,22,Vertical Fang,5,Torso,60,22,Part counter,58,60
+2,67,56907,57016,72603,42,Vertical Fang,5,Tail,25,42,Part counter,60,60
+2,68,58219,58328,72588,15,Cleave Fang,2,Head,65,15,Part counter,45,47
+2,69,58438,58547,72562,26,Cleave Fang,2,Torso,60,26,Part counter,69,71
+2,70,58547,58657,72536,26,Cleave Fang,2,Torso,60,26,Part counter,69,71
+2,71,58657,58766,72417,119,Cleave Fang,2,Tail,25,56,Video split,80,81
+2,71,58657,58766,72417,,Cleave Fang,2,Tail,25,63,Video split,90,90
+2,72,58766,58875,72387,30,Cleave Fang,2,Back Leg,80,30,Part counter,159,163
+2,73,62172,62282,72374,13,Round Fang,18,Torso,60,13,Part counter,34,36
+2,74,62282,62391,72361,13,Round Fang,18,Head,65,13,Part counter,39,41
+2,75,63266,63375,72356,5,Vertical Fang,6,Cape,95,3,Video split,54,74
+2,75,63266,63375,72356,,Vertical Fang,6,Cape,95,2,Inferred remainder,,
+2,76,64797,64907,72339,17,Cleave Fang,3,Torso,60,17,Part counter,45,46
+2,77,64907,65016,72313,26,Cleave Fang,3,Torso,60,26,Part counter,69,71
+2,78,65016,65125,72299,14,Cleave Fang,3,Cape,95,3,Video split,54,74
+2,78,65016,65125,72299,,Cleave Fang,3,Cape,95,4,Video split,75,96
+2,78,65016,65125,72299,,Cleave Fang,3,Cape,95,7,Video split,140,160

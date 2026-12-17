@@ -1,0 +1,135 @@
+Change,Log start ms,Log end ms,HP after,HP lost,Pattern,Trial,Part,Damage,Slash defense,Split method,Candidate MV,Fitted bonus points,Predicted damage,No bonus prediction
+1,6125,6234,74931,69,Opening hit,1,Head,69,65,Counter,,,,
+2,8297,8406,74901,30,Heavy Ground paired sweeps,1,Head,30,65,Counter,40,0,30,30
+3,8406,8516,74892,9,Heavy Ground paired sweeps,1,Cape,9,95,Counter,80,0,9,9
+4,9047,9156,74862,30,Heavy Ground paired sweeps,1,Head,30,65,Counter,40,1,30,30
+5,9156,9266,74784,78,Heavy Ground paired sweeps,1,Torso,78,60,Counter,90,1,78,78
+6,9922,10031,74634,150,Heavy Ground paired sweeps,1,Front Leg,119,40,Separate counters,90,2,119,116
+6,9922,10031,74634,,Heavy Ground paired sweeps,1,Head,31,65,Separate counters,40,2,31,30
+7,11234,11344,74581,53,Heavy Ground paired sweeps,2,Front Leg,53,40,Counter,40,3,53,52
+8,11344,11453,74572,9,Heavy Ground paired sweeps,2,Cape,9,95,Counter,80,3,9,9
+9,12109,12219,74530,42,Heavy Ground paired sweeps,2,Cape,10,95,Separate counters,90,4,10,10
+9,12109,12219,74530,,Heavy Ground paired sweeps,2,Head,32,65,Separate counters,40,4,32,30
+10,12766,12875,74494,36,Heavy Ground paired sweeps,2,Torso,36,60,Counter,40,4,36,34
+11,12875,12984,74484,10,Heavy Ground paired sweeps,2,Cape,10,95,Counter,90,4,10,10
+12,13516,13625,74394,90,Heavy Ground paired sweeps,2,Torso,90,60,Counter,100,4,90,86
+13,13625,13734,74349,45,Heavy Ground paired sweeps,2,Torso,45,60,Counter,50,4,45,43
+14,15797,15906,74314,35,Heavy Ground paired sweeps,3,Back Leg,35,80,Counter,80,1,35,35
+15,15906,16016,74279,35,Heavy Ground paired sweeps,3,Torso,35,60,Counter,40,1,35,34
+16,16672,16781,74226,53,Heavy Ground paired sweeps,3,Front Leg,53,40,Counter,40,2,53,52
+17,16781,16984,74107,119,Heavy Ground paired sweeps,3,Front Leg,119,40,Counter,90,2,119,116
+18,17312,17422,74076,31,Heavy Ground paired sweeps,3,Head,31,65,Counter,40,3,31,30
+19,17422,17531,74066,10,Heavy Ground paired sweeps,3,Cape,10,95,Counter,90,3,10,10
+20,18078,18187,74015,51,Heavy Ground paired sweeps,3,Back Leg,45,80,Separate counters,100,4,45,43
+20,18078,18187,74015,,Heavy Ground paired sweeps,3,Cape,6,95,Separate counters,50,4,6,5
+21,20781,20891,73980,35,Heavy Ground paired sweeps,4,Back Leg,35,80,Counter,80,1,35,35
+22,21656,21766,73927,53,Heavy Ground paired sweeps,4,Front Leg,53,40,Counter,40,2,53,52
+23,21766,21875,73917,10,Heavy Ground paired sweeps,4,Cape,10,95,Counter,90,2,10,10
+24,22312,22422,73864,53,Heavy Ground paired sweeps,4,Front Leg,53,40,Counter,40,3,53,52
+25,22422,22531,73824,40,Heavy Ground paired sweeps,4,Back Leg,40,80,Counter,90,3,40,39
+26,22953,23062,73818,6,Heavy Ground paired sweeps,4,Cape,6,95,Counter,50,4,6,5
+27,23062,23172,73773,45,Heavy Ground paired sweeps,4,Back Leg,45,80,Counter,100,4,45,43
+28,27422,27531,73629,144,Light Ground pattern,1,Front Leg,144,40,Counter,110,1,144,143
+29,27969,28078,73555,74,Light Ground pattern,1,Head,74,65,Counter,95,2,74,72
+30,28187,28297,73470,85,Light Ground pattern,1,Torso,85,60,Counter,95,3,85,82
+31,28828,28937,73352,118,Light Ground pattern,1,Head,118,65,Counter,150,4,118,113
+32,30891,31000,73266,86,Light Ground pattern,2,Head,86,65,Counter,110,4,86,83
+33,31328,31437,73191,75,Light Ground pattern,2,Head,75,65,Counter,95,4,75,72
+34,31656,31766,73116,75,Light Ground pattern,2,Head,75,65,Counter,95,4,75,72
+35,32203,32312,73099,17,Light Ground pattern,2,Cape,17,95,Counter,150,4,17,16
+36,33297,33500,72964,135,Light Ground pattern,3,Front Leg,135,40,Counter,100,4,135,130
+37,33937,34047,72878,86,Light Ground pattern,3,Head,86,65,Counter,110,4,86,83
+38,34266,34375,72867,11,Light Ground pattern,3,Cape,11,95,Counter,95,4,11,10
+39,34703,34812,72792,75,Light Ground pattern,3,Head,75,65,Counter,95,4,75,72
+40,35250,35359,72674,118,Light Ground pattern,3,Head,118,65,Counter,150,4,118,113
+41,37109,37219,72588,86,Light Ground pattern,4,Head,86,65,Counter,110,4,86,83
+42,37547,37656,72577,11,Light Ground pattern,4,Cape,11,95,Counter,95,4,11,10
+43,37875,38078,72502,75,Light Ground pattern,4,Head,75,65,Counter,95,4,75,72
+44,38406,38516,72485,17,Light Ground pattern,4,Cape,17,95,Counter,150,4,17,16
+45,40594,40703,72355,130,Light Ground pattern,5,Front Leg,130,40,Counter,100,0,130,130
+46,41141,41250,72271,84,Light Ground pattern,5,Head,84,65,Counter,110,1,84,83
+47,41562,41672,72260,11,Light Ground pattern,5,Cape,11,95,Counter,95,2,11,10
+48,41891,42000,72175,85,Light Ground pattern,5,Torso,85,60,Counter,95,3,85,82
+49,42547,42656,72057,118,Light Ground pattern,5,Head,118,65,Counter,150,4,118,113
+50,44078,44187,71927,130,Light Ground pattern,6,Front Leg,130,40,Counter,100,0,130,130
+51,44500,44609,71843,84,Light Ground pattern,6,Head,84,65,Counter,110,1,84,83
+52,44937,45047,71832,11,Light Ground pattern,6,Cape,11,95,Counter,95,2,11,10
+53,45266,45375,71758,74,Light Ground pattern,6,Head,74,65,Counter,95,3,74,72
+54,45812,45922,71741,17,Light Ground pattern,6,Cape,17,95,Counter,150,4,17,16
+55,47547,47656,71655,86,Light Ground pattern,7,Head,86,65,Counter,110,4,86,83
+56,47875,47984,71580,75,Light Ground pattern,7,Head,75,65,Counter,95,4,75,72
+57,48203,48312,71569,11,Light Ground pattern,7,Cape,11,95,Counter,95,4,11,10
+58,48859,48969,71451,118,Light Ground pattern,7,Head,118,65,Counter,150,4,118,113
+59,50703,50812,71365,86,Light Ground pattern,8,Head,86,65,Counter,110,4,86,83
+60,51141,51250,71290,75,Light Ground pattern,8,Head,75,65,Counter,95,4,75,72
+61,51453,51562,71204,86,Light Ground pattern,8,Torso,86,60,Counter,95,4,86,82
+62,52000,52109,71187,17,Light Ground pattern,8,Cape,17,95,Counter,150,4,17,16
+63,55375,55484,71135,52,Round Fang,1,Front Leg,52,40,Counter,,,,
+64,55484,55594,71108,27,Round Fang,1,Head,27,65,Counter,,,,
+65,55594,55703,71104,4,Round Fang,1,Cape,4,95,Counter,,,,
+66,55703,55812,71080,24,Round Fang,1,Back Leg,24,80,Counter,,,,
+67,56359,56469,71046,34,Vertical Fang,1,Head,34,65,Counter,,,,
+68,56469,56578,71032,14,Vertical Fang,1,Cape,7,95,Video split,,,,
+68,56469,56578,71032,,Vertical Fang,1,Cape,7,95,Video split,,,,
+69,57766,57875,70997,35,Cleave Fang,1,Head,35,65,Counter,,,,
+70,57875,57984,70945,52,Cleave Fang,1,Cape,7,95,Video split,,,,
+70,57875,57984,70945,,Cleave Fang,1,Cape,7,95,Video split,,,,
+70,57875,57984,70945,,Cleave Fang,1,Cape,8,95,Video split,,,,
+70,57875,57984,70945,,Cleave Fang,1,Cape,13,95,Video split,,,,
+70,57875,57984,70945,,Cleave Fang,1,Cape,17,95,Video split,,,,
+71,61578,61687,70915,30,Round Fang,2,Head,30,65,Counter,,,,
+72,61687,61797,70863,52,Round Fang,2,Front Leg,52,40,Counter,,,,
+73,61797,61906,70833,30,Round Fang,2,Torso,30,60,Counter,,,,
+74,62547,62656,70822,11,Vertical Fang,2,Cape,4,95,Video split,,,,
+74,62547,62656,70822,,Vertical Fang,2,Cape,7,95,Video split,,,,
+75,62656,62766,70815,7,Vertical Fang,2,Cape,7,95,Counter,,,,
+76,63969,64078,70780,35,Cleave Fang,2,Head,35,65,Counter,,,,
+77,64078,64187,70718,62,Cleave Fang,2,Torso,62,60,Counter,,,,
+78,64297,64406,70674,44,Cleave Fang,2,Cape,7,95,Video split,,,,
+78,64297,64406,70674,,Cleave Fang,2,Cape,8,95,Video split,,,,
+78,64297,64406,70674,,Cleave Fang,2,Cape,12,95,Video split,,,,
+78,64297,64406,70674,,Cleave Fang,2,Cape,17,95,Video split,,,,
+79,67141,67250,70644,30,Round Fang,3,Head,30,65,Counter,,,,
+80,67250,67359,70592,52,Round Fang,3,Front Leg,52,40,Counter,,,,
+81,68016,68125,70546,46,Vertical Fang,3,Head,46,65,Counter,,,,
+82,69437,69547,70492,54,Cleave Fang,3,Head,54,65,Counter,,,,
+83,69547,69656,70315,177,Cleave Fang,3,Head,54,65,Video split,,,,
+83,69547,69656,70315,,Cleave Fang,3,Head,123,65,Video split,,,,
+84,69766,69875,70090,225,Cleave Fang,3,Front Leg,106,40,Video split,,,,
+84,69766,69875,70090,,Cleave Fang,3,Front Leg,119,40,Video split,,,,
+85,73812,73922,70080,10,Light Aerial pattern,1,Cape,10,95,Counter,90,0,10,10
+86,74250,74359,70069,11,Light Aerial pattern,1,Cape,11,95,Counter,100,1,11,11
+87,76094,76203,70059,10,Light Aerial pattern,2,Cape,10,95,Counter,90,0,10,10
+88,76531,76641,70048,11,Light Aerial pattern,2,Cape,11,95,Counter,100,1,11,11
+89,77187,77297,69963,85,Light Aerial pattern,2,Head,85,65,Counter,110,2,85,83
+90,78922,79031,69953,10,Light Aerial pattern,3,Cape,10,95,Counter,90,0,10,10
+91,79469,79578,69866,87,Light Aerial pattern,3,Torso,87,60,Counter,100,1,87,86
+92,80125,80234,69781,85,Light Aerial pattern,3,Head,85,65,Counter,110,2,85,83
+93,81766,81875,69771,10,Light Aerial pattern,4,Cape,10,95,Counter,90,0,10,10
+94,82516,82625,69684,87,Light Aerial pattern,4,Torso,87,60,Counter,100,1,87,86
+95,83172,83281,69599,85,Light Aerial pattern,4,Head,85,65,Counter,110,2,85,83
+96,84797,84906,69589,10,Light Aerial pattern,5,Cape,10,95,Counter,90,0,10,10
+97,85453,85562,69502,87,Light Aerial pattern,5,Torso,87,60,Counter,100,1,87,86
+98,86109,86219,69417,85,Light Aerial pattern,5,Head,85,65,Counter,110,2,85,83
+99,89359,89469,69410,7,Heavy Aerial paired pattern,1,Cape,7,95,Counter,60,0,7,7
+100,90562,90672,69403,7,Heavy Aerial paired pattern,2,Cape,7,95,Counter,60,1,7,7
+101,91641,91750,69396,7,Heavy Aerial paired pattern,3,Cape,7,95,Counter,60,2,7,7
+102,95234,95344,69376,20,Heavy Aerial paired pattern,4,Cape,7,95,Video split,60,0,7,7
+102,95234,95344,69376,,Heavy Aerial paired pattern,4,Cape,13,95,Video split,120,0,13,13
+103,96328,96531,69369,7,Heavy Aerial paired pattern,5,Cape,7,95,Counter,60,1,7,7
+104,96531,96641,69356,13,Heavy Aerial paired pattern,5,Cape,13,95,Counter,120,1,13,13
+105,99469,99578,69349,7,Heavy Aerial paired pattern,6,Cape,7,95,Counter,60,0,7,7
+106,99578,99687,69336,13,Heavy Aerial paired pattern,6,Cape,13,95,Counter,120,0,13,13
+107,100672,100781,69329,7,Heavy Aerial paired pattern,7,Cape,7,95,Counter,60,1,7,7
+108,103484,103594,69128,201,Heavy Aerial paired pattern,8,Front Leg,155,40,Separate counters,120,0,155,155
+108,103484,103594,69128,,Heavy Aerial paired pattern,8,Head,46,65,Separate counters,60,0,46,46
+109,104797,104906,69082,46,Heavy Aerial paired pattern,9,Head,46,65,Counter,60,1,46,46
+110,104906,105016,68925,157,Heavy Aerial paired pattern,9,Front Leg,157,40,Counter,120,1,157,155
+111,107516,107625,68879,46,Heavy Aerial paired pattern,10,Head,46,65,Counter,60,0,46,46
+112,108828,108937,68833,46,Heavy Aerial paired pattern,11,Head,46,65,Counter,60,1,46,46
+113,111312,111422,68787,46,Heavy Aerial paired pattern,12,Head,46,65,Counter,60,0,46,46
+114,112625,112734,68741,46,Heavy Aerial paired pattern,13,Head,46,65,Counter,60,1,46,46
+115,113922,114031,68734,7,Heavy Aerial paired pattern,14,Cape,7,95,Counter,60,2,7,7
+116,118172,118281,68688,46,Heavy Aerial paired pattern,15,Head,46,65,Counter,60,0,46,46
+117,119266,119375,68609,79,Heavy Aerial paired pattern,16,Front Leg,79,40,Counter,60,1,79,78
+118,120344,120453,68530,79,Heavy Aerial paired pattern,17,Front Leg,79,40,Counter,60,2,79,78

@@ -1,0 +1,88 @@
+Swing,Move,Watch ms,HP after,HP loss once,Part,Counter A loss
+1,Round Fang,4141,74987,13,Torso,13
+1,Round Fang,4250,74974,13,Head,13
+2,Vertical Fang,5125,74969,5,Cape,5
+3,Cleave Fang,6657,74967,2,Cape,2
+3,Cleave Fang,6766,74941,26,Torso,26
+3,Cleave Fang,6875,74922,19,Cape,19
+4,Round Fang,10797,74909,13,Torso,13
+4,Round Fang,10907,74896,13,Head,13
+5,Vertical Fang,11891,74891,5,Cape,5
+6,Round Fang,14829,74871,20,Front Leg,20
+6,Round Fang,14938,74858,13,Head,13
+7,Vertical Fang,16032,74853,5,Cape,5
+8,Cleave Fang,17547,74810,43,Torso,43
+8,Cleave Fang,17657,74750,60,Torso,60
+8,Cleave Fang,17766,74724,26,Torso,26
+8,Cleave Fang,17875,74698,26,Head,26
+9,Round Fang,21485,74686,12,Head,12
+9,Round Fang,21594,74664,22,Front Leg,22
+10,Vertical Fang,22469,74662,2,Cape,2
+10,Vertical Fang,22579,74659,3,Cape,3
+11,Cleave Fang,24094,74642,17,Torso,17
+11,Cleave Fang,24204,74616,26,Torso,26
+11,Cleave Fang,24313,74586,30,Back Leg,30
+11,Cleave Fang,24422,74497,89,Torso,89
+12,Round Fang,29219,74485,12,Head,12
+12,Round Fang,29329,74463,22,Front Leg,22
+12,Round Fang,29438,74456,7,Back Leg,7
+13,Vertical Fang,30313,74454,2,Cape,2
+13,Vertical Fang,30422,74451,3,Cape,3
+13,Vertical Fang,30532,74409,42,Tail,42
+14,Round Fang,33454,74397,12,Head,12
+14,Round Fang,33563,74375,22,Front Leg,22
+14,Round Fang,33672,74368,7,Back Leg,7
+15,Vertical Fang,34532,74363,5,Cape,5
+15,Vertical Fang,34641,74321,42,Tail,42
+16,Round Fang,38016,74309,12,Head,12
+16,Round Fang,38125,74287,22,Front Leg,22
+17,Vertical Fang,39000,74285,2,Cape,2
+17,Vertical Fang,39110,74221,64,Torso,22
+17,Vertical Fang,39110,74221,,Tail,42
+18,Cleave Fang,40516,74204,17,Torso,17
+18,Cleave Fang,40625,74178,26,Torso,26
+18,Cleave Fang,40735,74092,86,Torso,86
+18,Cleave Fang,40844,74036,56,Tail,56
+19,Round Fang,49657,74023,13,Head,13
+19,Round Fang,49766,74001,22,Front Leg,22
+19,Round Fang,49875,73991,10,Back Leg,10
+20,Vertical Fang,50750,73988,3,Cape,3
+20,Vertical Fang,50860,73971,17,Torso,17
+20,Vertical Fang,50969,73949,22,Torso,22
+21,Cleave Fang,52282,73932,17,Torso,17
+21,Cleave Fang,52485,73757,175,Torso,175
+22,Round Fang,55969,73741,16,Cape,3
+22,Round Fang,55969,73741,,Head,13
+23,Vertical Fang,56844,73738,3,Cape,3
+23,Vertical Fang,56954,73716,22,Torso,22
+23,Vertical Fang,57063,73713,3,Cape,3
+24,Cleave Fang,58375,73687,26,Torso,26
+24,Cleave Fang,58485,73661,26,Torso,26
+24,Cleave Fang,58594,73631,30,Torso,30
+24,Cleave Fang,58704,73597,34,Torso,34
+24,Cleave Fang,58813,73590,7,Cape,7
+25,Round Fang,62188,73577,13,Head,13
+25,Round Fang,62297,73524,53,Front Leg,31
+25,Round Fang,62297,73524,,Back Leg,22
+26,Vertical Fang,63157,73495,29,Cape,3
+26,Vertical Fang,63157,73495,,Torso,26
+27,Cleave Fang,64579,73469,26,Torso,26
+27,Cleave Fang,64688,73439,30,Torso,30
+27,Cleave Fang,64797,73405,34,Torso,34
+27,Cleave Fang,64907,73345,60,Torso,60
+28,Round Fang,67610,73282,63,Head,18
+28,Round Fang,67610,73282,,Torso,45
+29,Vertical Fang,68485,73279,3,Cape,3
+29,Vertical Fang,68594,73231,48,Torso,48
+30,Cleave Fang,69907,73138,93,Torso,93
+30,Cleave Fang,70016,73134,4,Cape,4
+31,Round Fang,73829,73095,39,Head,39
+32,Vertical Fang,74813,73047,48,Torso,48
+33,Cleave Fang,76235,72987,60,Torso,60
+33,Cleave Fang,76344,72983,4,Cape,4
+34,Round Fang,79375,72944,39,Head,39
+35,Vertical Fang,80360,72896,48,Torso,48
+36,Cleave Fang,81766,72836,60,Torso,60
+36,Cleave Fang,81875,72832,4,Cape,4
+37,Vertical Fang,85469,72784,48,Torso,48
+38,Cleave Fang,86875,72724,60,Torso,60

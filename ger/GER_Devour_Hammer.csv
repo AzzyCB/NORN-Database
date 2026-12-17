@@ -1,0 +1,5 @@
+Blade,Style ID,Style,Burst before,Part,Sample start ms,Sample end ms,HP before,HP after,Loss,Counter A loss,Counter B loss
+Hammer P +0,201,Type Two,0,Torso,5593,5797,75000,74978,22,22,0
+Hammer P +0,206,Hell's Claws,1,Torso,9406,9515,74978,74954,24,24,0
+Hammer P +0,209,Hawk's Flight,1,Torso,13656,13765,74954,74930,24,24,0
+Hammer P +0,302,Driving Jaw,1,Head,17687,17797,74930,74827,103,103,103

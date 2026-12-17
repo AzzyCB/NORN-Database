@@ -1,0 +1,439 @@
+{
+  "id": "blitz-overmetal-charge-crush-20261211",
+  "game": "God Eater: Resurrection",
+  "source": "User-reported damage measurements; no new raw capture supplied",
+  "excludedFormulaEvidence": [
+    "Heavenly Father capture, per user instruction"
+  ],
+  "aragami": "Blitz Hannibal",
+  "weapon": {
+    "reportedName": "Overmetal",
+    "plusLevel": 30,
+    "displayedAttack": null
+  },
+  "move": "Charge Crush",
+  "conditions": {
+    "hp": 1,
+    "burstLevel": 3,
+    "devourSkillsAllActive": true,
+    "positiveSkillLevel": 10,
+    "negativeSkillLevels": null,
+    "hiddenAttack": "Only observations explicitly marked hidden",
+    "activation": "Not recorded; relevant normal/activated arrays match",
+    "fullyChargedStandaloneEachHit": null,
+    "staminaAtImpact": null,
+    "comboPosition": null,
+    "contactPosition": null
+  },
+  "skills": [
+    {
+      "name": "Auto Guard",
+      "level": 10
+    },
+    {
+      "name": "All Out Attack",
+      "level": 10
+    },
+    {
+      "name": "Sword Master",
+      "level": 10
+    },
+    {
+      "name": "Hidden Attack",
+      "level": 10
+    },
+    {
+      "name": "[B] Melee ATK",
+      "level": 10
+    },
+    {
+      "name": "[B] Super Muted",
+      "level": 10
+    },
+    {
+      "name": "[B] Firm Stand",
+      "level": 10
+    },
+    {
+      "name": "Guard Speed",
+      "level": 10
+    },
+    {
+      "name": "Stamina",
+      "level": 10
+    },
+    {
+      "name": "Guard Radius",
+      "level": 10
+    },
+    {
+      "name": "Combo Master",
+      "level": 10
+    },
+    {
+      "name": "Step Distance",
+      "level": 10
+    },
+    {
+      "name": "Survival Instinct",
+      "level": 10
+    },
+    {
+      "name": "Wild Instinct",
+      "level": 10
+    },
+    {
+      "name": "Firm Stand",
+      "level": 10
+    },
+    {
+      "name": "Prepared",
+      "level": 10
+    },
+    {
+      "name": "Athlete",
+      "level": 10
+    },
+    {
+      "name": "Steps Master",
+      "level": 10
+    },
+    {
+      "name": "Calm Breather",
+      "level": 10
+    },
+    {
+      "name": "Stamina Auto-Recovery",
+      "level": 10
+    },
+    {
+      "name": "Mid-Air Jump",
+      "level": 10
+    },
+    {
+      "name": "Muted",
+      "level": 10
+    },
+    {
+      "name": "Burst Duration",
+      "level": 10
+    },
+    {
+      "name": "Adrenaline Rush",
+      "level": 10
+    },
+    {
+      "name": "Melee Atk Specialist",
+      "level": 10
+    },
+    {
+      "name": "Charged Ability Speed",
+      "level": 10
+    },
+    {
+      "name": "Melee ATK",
+      "level": 10
+    },
+    {
+      "name": "Crush Up X",
+      "level": 10
+    },
+    {
+      "name": "Speed",
+      "level": 10
+    },
+    {
+      "name": "Melee Attack Speed",
+      "sign": "negative",
+      "level": null
+    },
+    {
+      "name": "Hate Up",
+      "sign": "negative",
+      "level": null
+    }
+  ],
+  "devourSkills": [
+    "Vs. Weak Point Booster",
+    "Red Mist +",
+    "Melee Specialist",
+    "Red Mist"
+  ],
+  "observations": [
+    {
+      "id": "scales-intact",
+      "part": "Scales",
+      "broken": false,
+      "hidden": false,
+      "damage": 8025,
+      "defenseNameSuffix": "Hannibal_Back_Default",
+      "crushResistance": 45,
+      "physicalResponse": 0.55,
+      "weakPointFactorHypothesis": 1,
+      "hiddenFactorHypothesis": 1,
+      "modelDamage": 8024.500000000001,
+      "modelResidual": 0.4999999999990905,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58812,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58902,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58905,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58904,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "head-intact",
+      "part": "Head",
+      "broken": false,
+      "hidden": false,
+      "damage": 8754,
+      "defenseNameSuffix": "Hannibal_Head_Default",
+      "crushResistance": 40,
+      "physicalResponse": 0.6,
+      "weakPointFactorHypothesis": 1,
+      "hiddenFactorHypothesis": 1,
+      "modelDamage": 8754.0,
+      "modelResidual": 0.0,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58862,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58952,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58955,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58954,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-intact-hidden",
+      "part": "Gauntlet",
+      "broken": false,
+      "hidden": true,
+      "damage": 24075,
+      "defenseNameSuffix": "Hannibal_LeftArm_Default",
+      "crushResistance": 45,
+      "physicalResponse": 0.55,
+      "weakPointFactorHypothesis": 1,
+      "hiddenFactorHypothesis": 3,
+      "modelDamage": 24073.500000000004,
+      "modelResidual": 1.499999999996362,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58832,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58922,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58925,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58924,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-broken-1",
+      "part": "Gauntlet",
+      "broken": true,
+      "hidden": false,
+      "damage": 15461,
+      "defenseNameSuffix": "Hannibal_LeftArm_Default",
+      "crushResistance": 20,
+      "physicalResponse": 0.8,
+      "weakPointFactorHypothesis": 1.32,
+      "hiddenFactorHypothesis": 1,
+      "modelDamage": 15407.04,
+      "modelResidual": 53.95999999999913,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58832,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58922,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58925,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58924,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-broken-2",
+      "part": "Gauntlet",
+      "broken": true,
+      "hidden": false,
+      "damage": 15407,
+      "defenseNameSuffix": "Hannibal_LeftArm_Default",
+      "crushResistance": 20,
+      "physicalResponse": 0.8,
+      "weakPointFactorHypothesis": 1.32,
+      "hiddenFactorHypothesis": 1,
+      "modelDamage": 15407.04,
+      "modelResidual": -0.040000000000873115,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58832,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58922,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58925,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58924,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "gauntlet-broken-hidden",
+      "part": "Gauntlet",
+      "broken": true,
+      "hidden": true,
+      "damage": 46222,
+      "defenseNameSuffix": "Hannibal_LeftArm_Default",
+      "crushResistance": 20,
+      "physicalResponse": 0.8,
+      "weakPointFactorHypothesis": 1.32,
+      "hiddenFactorHypothesis": 3,
+      "modelDamage": 46221.12,
+      "modelResidual": 0.8799999999973807,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58832,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58922,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58925,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58924,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    },
+    {
+      "id": "head-broken",
+      "part": "Head",
+      "broken": true,
+      "hidden": false,
+      "damage": 17333,
+      "defenseNameSuffix": "Hannibal_Head_Default",
+      "crushResistance": 10,
+      "physicalResponse": 0.9,
+      "weakPointFactorHypothesis": 1.32,
+      "hiddenFactorHypothesis": 1,
+      "modelDamage": 17332.920000000002,
+      "modelResidual": 0.07999999999810825,
+      "sourceRecords": [
+        {
+          "resource": "367_Building_NormalRank13",
+          "defenseId": 58862,
+          "sha256": "1481892187e9b3469376f845329bcc6b1ca5ce319f275945ff783b0ce99ae24e"
+        },
+        {
+          "resource": "402_Tower_RareRank14",
+          "defenseId": 58952,
+          "sha256": "e2fd0026f30cb1d2305783f2edef7e1679d87b14e1dc87d023b56517ad84e21a"
+        },
+        {
+          "resource": "434_Metro_DLCMission9",
+          "defenseId": 58955,
+          "sha256": "3a714263c926051a22adcdeef77503971558852b053b3f02420485ef7ab72285"
+        },
+        {
+          "resource": "444_Ship_DLCMission19",
+          "defenseId": 58954,
+          "sha256": "e29e9dbb902fecc93e1f50733af0faeaec7966db8ec47b8979f51bd4cf95007d"
+        }
+      ]
+    }
+  ],
+  "status": "Relative-fit evidence; absolute formula and rounding unresolved",
+  "hypotheses": [
+    "Residual weak-point multiplier 1.32, consistent with Sword Master 1.20 times Vs. Weak Point Booster 1.10",
+    "Hidden Attack approximately 3",
+    "Buster contact-position/sweet-spot variation suggested by user; unconfirmed",
+    "Combo position and stamina-dependent skills are alternative sources of variation"
+  ],
+  "analysis": {
+    "anchorObservation": "head-intact",
+    "fittedPreResistanceDamage": 14590.0,
+    "notIndependentPrediction": true,
+    "weakPointCombinedFactorHypothesis": 1.32,
+    "hiddenAttackRatioIntactEquivalentParts": 3.0,
+    "hiddenAttackRatioBrokenGauntlet": 3.000064905562407,
+    "gauntletRepeatDifference": 54,
+    "gauntletRepeatDifferencePercent": 0.350490036996165,
+    "nearestIntegerSingleFinalRoundingFitsAllOtherHits": false,
+    "singleRoundingIntersectionBounds": [
+      14590.60606060606,
+      14590.435606060606
+    ],
+    "caveat": "Fits are relative to a measured head hit, not a formula reconstructed from weapon stats. Six hits lie within two damage of the unrounded model; 15,461 differs by about 54. Neither the outlier nor the smaller residuals identify a particular mechanism."
+  }
+}

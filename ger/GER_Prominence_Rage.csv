@@ -1,0 +1,5 @@
+Gun,Bullet,Part,Pierce MV,Video frame from first hit at 60 fps,Relative ms,Sample start ms,Sample end ms,HP before,HP after,Loss,Counter A loss,Counter B loss
+Apega II,Prominence Rage,Neck,86,0,0,24125,24234,74536,74512,24,24,0
+Apega II,Prominence Rage,Scales,57,6,100,24234,24344,74512,74465,47,47,47
+Apega II,Prominence Rage,Scales,57,12,200,24344,24453,74465,74418,47,47,47
+Apega II,Prominence Rage,Scales,57,18,300,24453,24562,74418,74371,47,47,47

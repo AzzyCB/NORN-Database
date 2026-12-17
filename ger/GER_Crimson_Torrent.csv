@@ -1,0 +1,3 @@
+Mission,Gun,Burst,Bullet,Target,Part,Video fps,First Pierce frame (zero based),First Crush frame (zero based),Pierce observed,Crush observed,Sample start ms,Sample end ms,HP before,HP after,Tail A before,Tail A after,Blaze prediction,Divine prediction
+Noble Dining,Andar +0,1,Crimson Torrent,Prithvi Mata,Tail,60,1195,1196,147,44,17422,17531,60288,60097,4641,4450,182,191
+Noble Dining,Apega II +0,1,Crimson Torrent,Prithvi Mata,Tail,60,604,606,72,34,12781,12890,60288,60182,4641,4535,106,101

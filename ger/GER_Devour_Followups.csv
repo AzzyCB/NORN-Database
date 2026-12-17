@@ -1,0 +1,28 @@
+Target,Style,Sequence,Contact,Burst before,Player HP band,Log start ms,Log end ms,HP before,HP after,Damage,Part,Counter A loss,Counter B loss
+Blitz Hannibal,Dionaea,After guard,1,0,Full,14422,14532,135696,135265,431,Legs,431,0
+Blitz Hannibal,Dionaea,Ordinary,1,1,Near empty,20657,20766,135265,135049,216,Belly,216,0
+Training Vajra,Butchery,Bite,1,0,Full,10687,10797,75000,74974,26,Torso,26,0
+Training Vajra,Butchery,Concentrated shot,1,1,Full,13531,13641,74974,74571,403,Torso,403,0
+Training Vajra,Mobius,Chain,1,1,Full,17141,17250,74571,74561,10,Head,10,10
+Training Vajra,Mobius,Chain,2,1,Full,17687,17797,74561,74551,10,Head,10,10
+Training Vajra,Mobius,Chain,3,1,Full,18344,18453,74551,74541,10,Head,10,10
+Training Vajra,Mobius,Chain,4,1,Full,18906,19016,74541,74531,10,Head,10,10
+Training Vajra,Mobius,Chain,5,1,Full,19453,19656,74531,74521,10,Head,10,10
+Training Vajra,Mobius,Chain,6,1,Full,20094,20203,74521,74511,10,Head,10,10
+Training Vajra,Mobius,Chain,7,1,Full,20641,20750,74511,74501,10,Head,10,10
+Training Vajra,Mobius,Chain,8,1,Full,21187,21297,74501,74491,10,Head,10,10
+Training Vajra,Mobius,Chain,9,1,Full,21844,21953,74491,74481,10,Head,10,10
+Training Vajra,Mobius,Chain,10,1,Full,22391,22500,74481,74471,10,Head,10,10
+Training Vajra,Mobius,Chain,11,1,Full,23047,23156,74471,74461,10,Head,10,10
+Training Vajra,Mobius,Chain,12,1,Full,23594,23703,74461,74451,10,Head,10,10
+Training Vajra,Mobius,Chain,13,1,Full,24156,24266,74451,74441,10,Head,10,10
+Training Vajra,Mobius,Chain,14,1,Full,24703,24812,74441,74431,10,Head,10,10
+Training Vajra,Mobius,Chain,15,1,Full,25359,25469,74431,74421,10,Head,10,10
+Training Vajra,Mobius,Chain,16,1,Full,25906,26016,74421,74411,10,Head,10,10
+Training Vajra,Mobius,Chain,17,1,Full,26469,26578,74411,74401,10,Head,10,10
+Training Vajra,Mobius,Chain,18,1,Full,27125,27234,74401,74391,10,Head,10,10
+Training Vajra,Mobius,Chain,19,1,Full,27672,27781,74391,74381,10,Head,10,10
+Training Vajra,Mobius,Chain,20,1,Full,28328,28437,74381,74371,10,Head,10,10
+Training Vajra,Mobius,Chain,21,1,Full,28875,28984,74371,74361,10,Head,10,10
+Training Vajra,Mobius,Chain,22,1,Full,29437,29547,74361,74351,10,Head,10,10
+Training Vajra,Mobius,Single,1,1,Full,34375,34484,74351,74341,10,Head,10,10

@@ -1,0 +1,6 @@
+Trial,Light swings before slam,Contact,Log start ms,Log end ms,Part,Damage,HP after,Counter A loss,Counter B loss
+1,0,Heavy Aerial,5453,5562,Head,156,74844,156,156
+2,1,Light Aerial,7640,7750,Cape,3,74841,3,0
+2,1,Heavy Aerial,8625,8734,Head,156,74685,156,156
+3,2,Light Aerial,12328,12437,Cape,3,74682,3,0
+3,2,Heavy Aerial,13422,13531,Head,156,74526,156,156

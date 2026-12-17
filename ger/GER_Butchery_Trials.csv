@@ -1,0 +1,9 @@
+Gun,Event,Burst before,Log start ms,Log end ms,HP before,HP after,Loss,Part,Counter A loss,Counter B loss,Video damage
+Apega II,Bite,0,10687,10797,75000,74974,26,Torso,26,0,26
+Apega II,Shot,1,13531,13641,74974,74571,403,Torso,403,0,403
+Type50 Auto-Gun P,Bite,0,7000,7203,75000,74974,26,Torso,26,0,26
+Type50 Auto-Gun P,Shot,1,9938,10141,74974,74806,168,Head,168,168,98 + 70
+Type50 Auto-Gun P,Shot,1,10141,10250,74806,74708,98,Head,98,98,98
+Type50 Auto-Gun P,Shot,1,10250,10359,74708,74638,70,Head,70,70,70
+Type50 Auto-Gun P,Shot,1,10359,10469,74638,74540,98,Head,98,98,98
+Type50 Auto-Gun P,Shot,1,10469,10578,74540,74470,70,Head,70,70,70

@@ -1,0 +1,22 @@
+Blade family,Target,Source,Log start ms,Log end ms,Video check s,Part,HP before,HP after,HP loss,Contact count,Interpretation
+Graveblade,Training Vajra,AragamiWatch,5672,5781,,Head,75000,74446,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,5781,5891,,Head,74446,73892,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6000,6109,,Cape,73892,73878,14,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6219,6328,,Head,73878,73324,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6328,6438,,Head,73324,72770,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6547,6656,,Head,72770,72216,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6875,6984,,Head,72216,71662,554,1,Impulse Edge
+Graveblade,Training Vajra,AragamiWatch,6984,7094,,Head,71662,71108,554,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,15.6,Torso,7524,7237,287,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,15.8,Tail,7237,7212,25,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,16.0,Tail,7212,7197,15,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,16.8,Tail,7197,7180,17,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,17.0,Legs,7180,6719,461,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,17.2,Legs,6719,6442,277,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,25.3,Face,6442,6237,205,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,25.5,Face,6237,6100,137,1,Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,27.9,Arms and Face,6100,5943,157,2,Impulse Edge. Arms 34 and face 123 by part counters
+Curse Katana,Kongou 02,Video overlay,,,41.8,Multiple,5943,5571,372,,Other actions. Excluded from Impulse Edge
+Curse Katana,Kongou 02,Video overlay,,,47.4,Torso,5571,4595,976,3,Impulse Edge. 717 then 259. Split of 717 from video and model
+Curse Katana,Kongou 02,Video overlay,,,48.0,Torso,4595,3619,976,3,Impulse Edge. 717 then 259. Split of 717 from video and model
+Curse Katana,Kongou 02,Video overlay,,,55.0,HP only,3619,3500,119,7,Venom pattern. Seven ticks of 17. Excluded from Impulse Edge
